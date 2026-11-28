@@ -739,5 +739,33 @@
   "kind": "fb-story",
   "at": "2026-11-28T18:16:00.000Z",
   "asset": "007-story-10.mp4"
+ },
+ {
+  "id": "008-reel-fb",
+  "ep": 8,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-11-28T19:00:00.000Z",
+  "asset": "008-reel-fb.mp4",
+  "caption": "Sent to crush the king's enemies, he kept their islands for himself and dared Harald Fairhair to come and take them. Ketill Flatnose, lord of the Hebrides. Viking Saga ep. 8. AI-generated portraits. Next: Hastein.\n#vikings #history #vikingsaga #medievalhistory #scotland"
+ },
+ {
+  "id": "008-reel-ig",
+  "ep": 8,
+  "key": "instagram",
+  "kind": "ig-reel",
+  "at": "2026-11-28T19:00:00.000Z",
+  "asset": "008-reel.mp4",
+  "caption": "Sent to crush the king's enemies, he kept their islands for himself and dared Harald Fairhair to come and take them. Ketill Flatnose, lord of the Hebrides. Viking Saga ep. 8. AI-generated portraits. Next: Hastein.\n#vikings #history #vikingsaga #medievalhistory #scotland"
+ },
+ {
+  "id": "008-threads",
+  "ep": 8,
+  "key": "threads",
+  "kind": "threads",
+  "at": "2026-11-28T19:01:00.000Z",
+  "asset": "008-social.mp4",
+  "text": "Sent to crush the king's enemies, he kept their islands for himself and dared Harald Fairhair to come and take them. Ketill Flatnose, lord of the Hebrides. Viking Saga ep. 8. AI-generated portraits. Next: Hastein.",
+  "topic": "History"
  }
 ]
