@@ -767,5 +767,165 @@
   "asset": "008-social.mp4",
   "text": "Sent to crush the king's enemies, he kept their islands for himself and dared Harald Fairhair to come and take them. Ketill Flatnose, lord of the Hebrides. Viking Saga ep. 8. AI-generated portraits. Next: Hastein.",
   "topic": "History"
+ },
+ {
+  "id": "008-story-1-ig",
+  "ep": 8,
+  "key": "story.parts.0.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T07:00:00.000Z",
+  "asset": "008-story-1.mp4"
+ },
+ {
+  "id": "008-story-1-fb",
+  "ep": 8,
+  "key": "story.parts.0.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T07:01:00.000Z",
+  "asset": "008-story-1.mp4"
+ },
+ {
+  "id": "008-story-2-ig",
+  "ep": 8,
+  "key": "story.parts.1.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T08:15:00.000Z",
+  "asset": "008-story-2.mp4"
+ },
+ {
+  "id": "008-story-2-fb",
+  "ep": 8,
+  "key": "story.parts.1.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T08:16:00.000Z",
+  "asset": "008-story-2.mp4"
+ },
+ {
+  "id": "008-story-3-ig",
+  "ep": 8,
+  "key": "story.parts.2.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T09:30:00.000Z",
+  "asset": "008-story-3.mp4"
+ },
+ {
+  "id": "008-story-3-fb",
+  "ep": 8,
+  "key": "story.parts.2.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T09:31:00.000Z",
+  "asset": "008-story-3.mp4"
+ },
+ {
+  "id": "008-story-4-ig",
+  "ep": 8,
+  "key": "story.parts.3.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T10:45:00.000Z",
+  "asset": "008-story-4.mp4"
+ },
+ {
+  "id": "008-story-4-fb",
+  "ep": 8,
+  "key": "story.parts.3.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T10:46:00.000Z",
+  "asset": "008-story-4.mp4"
+ },
+ {
+  "id": "008-story-5-ig",
+  "ep": 8,
+  "key": "story.parts.4.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T12:00:00.000Z",
+  "asset": "008-story-5.mp4"
+ },
+ {
+  "id": "008-story-5-fb",
+  "ep": 8,
+  "key": "story.parts.4.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T12:01:00.000Z",
+  "asset": "008-story-5.mp4"
+ },
+ {
+  "id": "008-story-6-ig",
+  "ep": 8,
+  "key": "story.parts.5.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T13:15:00.000Z",
+  "asset": "008-story-6.mp4"
+ },
+ {
+  "id": "008-story-6-fb",
+  "ep": 8,
+  "key": "story.parts.5.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T13:16:00.000Z",
+  "asset": "008-story-6.mp4"
+ },
+ {
+  "id": "008-story-7-ig",
+  "ep": 8,
+  "key": "story.parts.6.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T14:30:00.000Z",
+  "asset": "008-story-7.mp4"
+ },
+ {
+  "id": "008-story-7-fb",
+  "ep": 8,
+  "key": "story.parts.6.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T14:31:00.000Z",
+  "asset": "008-story-7.mp4"
+ },
+ {
+  "id": "008-story-8-ig",
+  "ep": 8,
+  "key": "story.parts.7.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T15:45:00.000Z",
+  "asset": "008-story-8.mp4"
+ },
+ {
+  "id": "008-story-8-fb",
+  "ep": 8,
+  "key": "story.parts.7.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T15:46:00.000Z",
+  "asset": "008-story-8.mp4"
+ },
+ {
+  "id": "008-story-9-ig",
+  "ep": 8,
+  "key": "story.parts.8.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T17:00:00.000Z",
+  "asset": "008-story-9.mp4"
+ },
+ {
+  "id": "008-story-9-fb",
+  "ep": 8,
+  "key": "story.parts.8.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T17:01:00.000Z",
+  "asset": "008-story-9.mp4"
+ },
+ {
+  "id": "008-story-10-ig",
+  "ep": 8,
+  "key": "story.parts.9.instagram",
+  "kind": "ig-story",
+  "at": "2026-11-29T18:15:00.000Z",
+  "asset": "008-story-10.mp4"
+ },
+ {
+  "id": "008-story-10-fb",
+  "ep": 8,
+  "key": "story.parts.9.facebook",
+  "kind": "fb-story",
+  "at": "2026-11-29T18:16:00.000Z",
+  "asset": "008-story-10.mp4"
  }
 ]
