@@ -133,3 +133,4 @@
 28/11/2026 20:03:26 008-threads: published https://www.threads.com/@chronorexhistory/post/DgS9cWjh95h
 29/11/2026 08:00:41 008-story-1-ig: published https://www.instagram.com/stories/chronorexhistory/4040923187448751303
 29/11/2026 08:01:09 008-story-1-fb: published 1186894440495980
+29/11/2026 08:01:11 007-story-1.mp4: removed from the cloud (all its posts are out since yesterday)
