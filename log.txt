@@ -188,3 +188,4 @@
 30/11/2026 15:01:10 009-story-7-fb: published 1589647362848191
 30/11/2026 16:10:42 009-story-8-ig: published https://www.instagram.com/stories/chronorexhistory/4041894588934723553
 30/11/2026 16:10:44 008-story-7.mp4: removed from the cloud (all its posts are out since yesterday)
+30/11/2026 16:11:08 009-story-8-fb: published 1463592538551584
