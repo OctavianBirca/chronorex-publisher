@@ -1121,5 +1121,23 @@
   "kind": "fb-story",
   "at": "2026-11-30T18:41:00.000Z",
   "asset": "009-story-11.mp4"
+ },
+ {
+  "id": "010-reel-fb",
+  "ep": 10,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-11-30T19:00:00.000Z",
+  "asset": "010-reel-fb.mp4",
+  "caption": "He robbed the tombs of Ireland's ancient kings, killed his own brother over a woman, and starved a fortress into surrender. Amlaíb Conung, Viking king of Dublin. Viking Saga ep. 10. Next: Björn Ironside.\n#vikings #history #vikingsaga #ireland #medievalhistory"
+ },
+ {
+  "id": "010-reel-ig",
+  "ep": 10,
+  "key": "instagram",
+  "kind": "ig-reel",
+  "at": "2026-11-30T19:00:00.000Z",
+  "asset": "010-reel.mp4",
+  "caption": "He robbed the tombs of Ireland's ancient kings, killed his own brother over a woman, and starved a fortress into surrender. Amlaíb Conung, Viking king of Dublin. Viking Saga ep. 10. Next: Björn Ironside.\n#vikings #history #vikingsaga #ireland #medievalhistory"
  }
 ]
