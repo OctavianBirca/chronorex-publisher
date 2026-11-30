@@ -167,3 +167,4 @@
 29/11/2026 20:03:00 009-reel-ig: published https://www.instagram.com/reel/DgViGtdql4V/
 29/11/2026 20:03:02 008-social.mp4: removed from the cloud (all its posts are out since yesterday)
 30/11/2026 08:00:39 009-story-1-ig: published https://www.instagram.com/stories/chronorexhistory/4041647975817518724
+30/11/2026 08:01:10 009-story-1-fb: published 1694260752056693
