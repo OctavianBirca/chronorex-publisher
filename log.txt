@@ -204,3 +204,4 @@
 30/11/2026 20:01:45 010-reel-ig: published https://www.instagram.com/reel/DgYG0FsxBrE/
 01/12/2026 08:01:24 010-story-1-ig: published https://www.instagram.com/stories/chronorexhistory/4042373100661247612
 01/12/2026 08:01:27 009-story-1.mp4: removed from the cloud (all its posts are out since yesterday)
+01/12/2026 08:01:50 010-story-1-fb: published 1751100219978974
