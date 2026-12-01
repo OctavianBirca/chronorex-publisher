@@ -1299,5 +1299,23 @@
   "kind": "fb-story",
   "at": "2026-12-01T18:16:00.000Z",
   "asset": "010-story-10.mp4"
+ },
+ {
+  "id": "011-reel-fb",
+  "ep": 11,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-12-01T19:00:00.000Z",
+  "asset": "011-reel-fb.mp4",
+  "caption": "He burned a mosque in Spain, sacked Pisa, and held a king for ransom. Björn Ironside, son of Ragnar in the sagas, and the great Viking voyage into the Mediterranean. Viking Saga ep. 11. Next: Garðar Svavarsson.\n#vikings #history #vikingsaga #bjornironside #medievalhistory"
+ },
+ {
+  "id": "011-reel-ig",
+  "ep": 11,
+  "key": "instagram",
+  "kind": "ig-reel",
+  "at": "2026-12-01T19:00:00.000Z",
+  "asset": "011-reel.mp4",
+  "caption": "He burned a mosque in Spain, sacked Pisa, and held a king for ransom. Björn Ironside, son of Ragnar in the sagas, and the great Viking voyage into the Mediterranean. Viking Saga ep. 11. Next: Garðar Svavarsson.\n#vikings #history #vikingsaga #bjornironside #medievalhistory"
  }
 ]
