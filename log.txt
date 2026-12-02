@@ -311,3 +311,5 @@
 02/12/2026 20:00:23 012-reel-fb: published https://www.facebook.com/reel/1705890344356445/
 02/12/2026 20:00:25 011-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 02/12/2026 20:00:27 011-reel.mp4: removed from the cloud (all its posts are out since yesterday)
+02/12/2026 20:00:28   012-reel-ig: release URL failed (/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api), retrying through a tunnel
+02/12/2026 20:01:10 012-reel-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
