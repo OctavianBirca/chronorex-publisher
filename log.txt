@@ -287,3 +287,4 @@
 02/12/2026 14:21:21 011-story-6-ig: ERROR cloudflared: no URL after 60 s (gave up)
 02/12/2026 15:30:01   011-story-7-ig: release URL failed (/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api), retrying through a tunnel
 02/12/2026 15:30:24 011-story-7-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
+02/12/2026 15:31:08 011-story-7-fb: published 1089437390769986
