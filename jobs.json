@@ -1477,5 +1477,23 @@
   "kind": "fb-story",
   "at": "2026-12-02T18:16:00.000Z",
   "asset": "011-story-10.mp4"
+ },
+ {
+  "id": "012-reel-fb",
+  "ep": 12,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-12-02T19:00:00.000Z",
+  "asset": "012-reel-fb.mp4",
+  "caption": "A storm drove him to an unknown land. His son came back to conquer it, and a champion hunted that son down. Garðar Svavarsson, the first to sail around Iceland. Viking Saga ep. 12. Next: Naddodd.\n#vikings #history #vikingsaga #iceland #medievalhistory"
+ },
+ {
+  "id": "012-reel-ig",
+  "ep": 12,
+  "key": "instagram",
+  "kind": "ig-reel",
+  "at": "2026-12-02T19:00:00.000Z",
+  "asset": "012-reel.mp4",
+  "caption": "A storm drove him to an unknown land. His son came back to conquer it, and a champion hunted that son down. Garðar Svavarsson, the first to sail around Iceland. Viking Saga ep. 12. Next: Naddodd.\n#vikings #history #vikingsaga #iceland #medievalhistory"
  }
 ]
