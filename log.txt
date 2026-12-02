@@ -289,3 +289,5 @@
 02/12/2026 15:30:24 011-story-7-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
 02/12/2026 15:31:08 011-story-7-fb: published 1089437390769986
 02/12/2026 15:31:11 010-story-7.mp4: removed from the cloud (all its posts are out since yesterday)
+02/12/2026 15:31:25   011-story-7-ig: release URL failed (/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api), retrying through a tunnel
+02/12/2026 15:31:59 011-story-7-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
