@@ -1012,7 +1012,7 @@
   "at": "2026-12-02T09:40:33.428Z",
   "error": "/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
  },
- "_tries_011-story-4-ig": 1,
+ "_tries_011-story-4-ig": 2,
  "011-story-4-fb": {
   "status": "done",
   "at": "2026-12-02T10:46:09.217Z",
