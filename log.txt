@@ -237,3 +237,5 @@
 01/12/2026 20:01:31 011-reel-ig: published https://www.instagram.com/reel/DgarjYJh4IO/
 01/12/2026 20:01:33 010-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 01/12/2026 20:01:36 010-reel.mp4: removed from the cloud (all its posts are out since yesterday)
+02/12/2026 08:00:01   011-story-1-ig: release URL failed (/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api), retrying through a tunnel
+02/12/2026 08:00:29 011-story-1-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
