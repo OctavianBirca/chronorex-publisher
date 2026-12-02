@@ -309,3 +309,4 @@
 02/12/2026 19:21:15 011-story-10-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api
 02/12/2026 19:21:25 011-story-10-fb: published 29920033370913905 (5 min late)
 02/12/2026 20:00:23 012-reel-fb: published https://www.facebook.com/reel/1705890344356445/
+02/12/2026 20:00:25 011-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
