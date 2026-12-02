@@ -1024,11 +1024,16 @@
   "at": "2026-12-02T11:01:24.273Z",
   "error": "/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
  },
- "_tries_011-story-5-ig": 2,
+ "_tries_011-story-5-ig": 3,
  "011-story-5-fb": {
   "status": "done",
   "at": "2026-12-02T12:01:08.468Z",
   "id": "1715989603576546"
  },
- "_removed_010-story-5.mp4": "2026-12-02T12:01:11.064Z"
+ "_removed_010-story-5.mp4": "2026-12-02T12:01:11.064Z",
+ "011-story-5-ig": {
+  "status": "failed",
+  "at": "2026-12-02T12:20:34.367Z",
+  "error": "/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+ }
 }
