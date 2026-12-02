@@ -976,11 +976,16 @@
  },
  "_removed_010-reel-fb.mp4": "2026-12-01T19:01:33.868Z",
  "_removed_010-reel.mp4": "2026-12-01T19:01:36.028Z",
- "_tries_011-story-1-ig": 2,
+ "_tries_011-story-1-ig": 3,
  "_removed_010-story-1.mp4": "2026-12-02T07:01:50.653Z",
  "011-story-1-fb": {
   "status": "done",
   "at": "2026-12-02T07:02:02.534Z",
   "id": "2734515613716959"
+ },
+ "011-story-1-ig": {
+  "status": "failed",
+  "at": "2026-12-02T07:21:27.789Z",
+  "error": "/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
  }
 }
