@@ -332,3 +332,4 @@
 03/12/2026 07:20:30 012-story-8-ig: off (Instagram account disabled)
 03/12/2026 07:20:31 012-story-9-ig: off (Instagram account disabled)
 03/12/2026 08:01:09 012-story-1-fb: published 1620420063221019
+03/12/2026 08:01:11 011-story-1.mp4: removed from the cloud (all its posts are out since yesterday)
