@@ -13,7 +13,9 @@ const GRAPH = "https://graph.facebook.com/v23.0";
 const THREADS = "https://graph.threads.net/v1.0";
 const REPO = process.env.GITHUB_REPOSITORY;
 const AHEAD = 40 * 60e3;           // a run handles jobs due within the next 40 min (runs start every 30 min, often late)
-const STORY_LATE = 120 * 60e3;     // a story part more than 2 h late is skipped (it would pile up with the next ones)
+const STORY_LATE = 120 * 60e3;
+// Instagram @chronorexhistory was permanently disabled by Meta on 2026-12-02: ig-* jobs are marked "off", never run
+const OFF = /^ig-/;     // a story part more than 2 h late is skipped (it would pile up with the next ones)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const paris = (d = new Date()) => d.toLocaleString("fr-FR", { timeZone: "Europe/Paris" });
 const log = (...a) => { const line = [paris(), ...a].join(" "); console.log(line); appendFileSync("log.txt", line + "\n"); };
@@ -141,6 +143,7 @@ async function main() {
   const jobs = readJSON("jobs.json", []), state = readJSON("state.json", {});
   const now = Date.now();
   for (const j of jobs) {
+    if (!state[j.id] && OFF.test(j.kind)) { state[j.id] = { status: "off", at: new Date().toISOString() }; log(`${j.id}: off (Instagram account disabled)`); save(state, `off ${j.id}`); continue; }
     const at = Date.parse(j.at);
     if (!state[j.id] && /story/.test(j.kind) && at < now - STORY_LATE) { state[j.id] = { status: "missed", at: new Date().toISOString() }; log(`${j.id}: missed (more than 2 h late), skipped`); save(state, `missed ${j.id}`); }
   }
