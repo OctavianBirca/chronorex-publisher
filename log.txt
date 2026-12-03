@@ -346,3 +346,4 @@
 03/12/2026 15:40:13 011-story-7.mp4: removed from the cloud (all its posts are out since yesterday)
 03/12/2026 16:31:09 012-story-7-fb: published 1204100198607218
 03/12/2026 17:00:25 011-story-8.mp4: removed from the cloud (all its posts are out since yesterday)
+03/12/2026 17:56:10 012-story-8-fb: published 29203678122593148
