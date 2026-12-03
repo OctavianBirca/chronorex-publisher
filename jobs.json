@@ -1648,5 +1648,69 @@
   "at": "2026-12-03T19:00:00.000Z",
   "asset": "013-reel-fb.mp4",
   "caption": "A Viking safe nowhere, a storm that threw him off the map, and a land of snow no one set out to find. Naddodd, the Viking who found Iceland by mistake. Viking Saga ep. 13. Next: Ragnvald Eysteinsson.\n#vikings #history #vikingsaga #iceland #medievalhistory"
+ },
+ {
+  "id": "013-story-1-fb",
+  "ep": 13,
+  "key": "story.parts.0.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T07:01:00.000Z",
+  "asset": "013-story-1.mp4"
+ },
+ {
+  "id": "013-story-2-fb",
+  "ep": 13,
+  "key": "story.parts.1.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T08:41:00.000Z",
+  "asset": "013-story-2.mp4"
+ },
+ {
+  "id": "013-story-3-fb",
+  "ep": 13,
+  "key": "story.parts.2.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T10:21:00.000Z",
+  "asset": "013-story-3.mp4"
+ },
+ {
+  "id": "013-story-4-fb",
+  "ep": 13,
+  "key": "story.parts.3.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T12:01:00.000Z",
+  "asset": "013-story-4.mp4"
+ },
+ {
+  "id": "013-story-5-fb",
+  "ep": 13,
+  "key": "story.parts.4.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T13:41:00.000Z",
+  "asset": "013-story-5.mp4"
+ },
+ {
+  "id": "013-story-6-fb",
+  "ep": 13,
+  "key": "story.parts.5.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T15:21:00.000Z",
+  "asset": "013-story-6.mp4"
+ },
+ {
+  "id": "013-story-7-fb",
+  "ep": 13,
+  "key": "story.parts.6.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T17:01:00.000Z",
+  "asset": "013-story-7.mp4"
+ },
+ {
+  "id": "013-story-8-fb",
+  "ep": 13,
+  "key": "story.parts.7.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-04T18:41:00.000Z",
+  "asset": "013-story-8.mp4"
  }
 ]
