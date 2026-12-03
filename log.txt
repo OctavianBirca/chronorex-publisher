@@ -323,3 +323,4 @@
 02/12/2026 20:21:30   012-reel-ig: release URL failed (/undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api), retrying through a tunnel
 02/12/2026 20:22:36 012-reel-ig: ERROR /undefined/media: Unsupported post request. Object with ID 'undefined' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (gave up)
 03/12/2026 07:20:18 012-story-1-ig: off (Instagram account disabled)
+03/12/2026 07:20:21 012-story-2-ig: off (Instagram account disabled)
