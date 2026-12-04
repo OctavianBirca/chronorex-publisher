@@ -370,3 +370,4 @@
 04/12/2026 18:01:18 012-story-8.mp4: removed from the cloud (all its posts are out since yesterday)
 04/12/2026 19:41:07 013-story-8-fb: published 1790303566434282
 04/12/2026 19:41:10 012-story-9.mp4: removed from the cloud (all its posts are out since yesterday)
+04/12/2026 20:00:28 014-reel-fb: published https://www.facebook.com/reel/2086864898700379/
