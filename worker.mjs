@@ -113,6 +113,22 @@ const RUN = {
     }
     return { id: st.video_id, url };
   },
+  // Facebook photo slider (poster, map, family tree, who's who) posted live: the PC's Windows task missed it on 2026-12-03/04
+  async "fb-poster"(j) {
+    const { page } = await metaIds(); const ids = [];
+    for (const name of j.assets) { // unpublished photos first, then one feed post that carries them all
+      const fd = new FormData();
+      fd.set("source", new Blob([readFileSync(await download(name))], { type: "image/png" }), name);
+      fd.set("published", "false"); fd.set("temporary", "true"); fd.set("access_token", T());
+      const p = await (await fetch(`${GRAPH}/${page}/photos`, { method: "POST", body: fd })).json();
+      if (p.error) throw new Error(`photo ${name}: ${p.error.message}`);
+      ids.push(p.id);
+    }
+    const params = { message: j.caption }; ids.forEach((id, i) => (params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id })));
+    const post = await graph("POST", `/${page}/feed`, T(), params);
+    const m = await graph("GET", "/" + post.id, T(), { fields: "permalink_url" }).catch(() => ({}));
+    return { id: post.id, url: m.permalink_url, photos: ids.length };
+  },
   async threads(j) {
     const t = process.env.THREADS_TOKEN;
     const p = await viaUrl(j, async (video_url) => {
@@ -172,9 +188,9 @@ async function main() {
 const KEEP = 24 * 3600e3;
 function cleanup(jobs, state) {
   if (!process.env.GITHUB_ACTIONS) return;
-  const assets = new Set(jobs.map((j) => j.asset));
+  const assets = new Set(jobs.flatMap((j) => j.assets || [j.asset]));
   for (const a of assets) {
-    const use = jobs.filter((j) => j.asset === a);
+    const use = jobs.filter((j) => j.asset === a || j.assets?.includes(a));
     if (!use.every((j) => state[j.id]) || Date.now() - Math.max(...use.map((j) => Date.parse(j.at))) < KEEP) continue;
     if (state["_removed_" + a]) continue;
     try { execFileSync("gh", ["release", "delete-asset", "media", a, "-y", "-R", REPO], { stdio: "ignore" }); } catch {}
