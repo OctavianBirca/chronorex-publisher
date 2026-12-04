@@ -1721,5 +1721,69 @@
   "at": "2026-12-04T19:00:00.000Z",
   "asset": "014-reel-fb.mp4",
   "caption": "He burned a rival king in his hall, cut the hair of Norway's first king, and was burned alive by that king's sons. Ragnvald Eysteinsson, Earl of Møre. Viking Saga ep. 14. Next: Rurik.\n#vikings #history #vikingsaga #haraldfairhair #medievalhistory"
+ },
+ {
+  "id": "014-story-1-fb",
+  "ep": 14,
+  "key": "story.parts.0.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T07:01:00.000Z",
+  "asset": "014-story-1.mp4"
+ },
+ {
+  "id": "014-story-2-fb",
+  "ep": 14,
+  "key": "story.parts.1.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T08:41:00.000Z",
+  "asset": "014-story-2.mp4"
+ },
+ {
+  "id": "014-story-3-fb",
+  "ep": 14,
+  "key": "story.parts.2.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T10:21:00.000Z",
+  "asset": "014-story-3.mp4"
+ },
+ {
+  "id": "014-story-4-fb",
+  "ep": 14,
+  "key": "story.parts.3.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T12:01:00.000Z",
+  "asset": "014-story-4.mp4"
+ },
+ {
+  "id": "014-story-5-fb",
+  "ep": 14,
+  "key": "story.parts.4.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T13:41:00.000Z",
+  "asset": "014-story-5.mp4"
+ },
+ {
+  "id": "014-story-6-fb",
+  "ep": 14,
+  "key": "story.parts.5.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T15:21:00.000Z",
+  "asset": "014-story-6.mp4"
+ },
+ {
+  "id": "014-story-7-fb",
+  "ep": 14,
+  "key": "story.parts.6.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T17:01:00.000Z",
+  "asset": "014-story-7.mp4"
+ },
+ {
+  "id": "014-story-8-fb",
+  "ep": 14,
+  "key": "story.parts.7.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-05T18:41:00.000Z",
+  "asset": "014-story-8.mp4"
  }
 ]
