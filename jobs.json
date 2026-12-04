@@ -1731,6 +1731,19 @@
   "asset": "014-story-1.mp4"
  },
  {
+  "id": "015-poster-fb",
+  "ep": 15,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-05T08:00:00.000Z",
+  "assets": [
+   "015-poster-1.png",
+   "015-poster-2.png",
+   "015-poster-3.png"
+  ],
+  "caption": "A foreigner invited to rule a land at war, a rebel cut down with all his men, and a dynasty that ruled for seven centuries.\n\nThis is Rurik, the Varangian prince of the Rus'.\n\nSwipe → his world on the map of the time, the family tree, and who's who.\n\nViking Saga, episode 15, tonight at 20:00 (Paris) on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #rurik"
+ },
+ {
   "id": "014-story-2-fb",
   "ep": 14,
   "key": "story.parts.1.facebook",
@@ -1769,19 +1782,6 @@
   "kind": "fb-story",
   "at": "2026-12-05T15:21:00.000Z",
   "asset": "014-story-6.mp4"
- },
- {
-  "id": "015-poster-fb",
-  "ep": 15,
-  "key": "poster.facebook",
-  "kind": "fb-poster",
-  "at": "2026-12-05T16:00:00.000Z",
-  "assets": [
-   "015-poster-1.png",
-   "015-poster-2.png",
-   "015-poster-3.png"
-  ],
-  "caption": "A foreigner invited to rule a land at war, a rebel cut down with all his men, and a dynasty that ruled for seven centuries.\n\nThis is Rurik, the Varangian prince of the Rus'.\n\nSwipe → his world on the map of the time, the family tree, and who's who.\n\nViking Saga, episode 15, tonight at 20:00 (Paris) on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #rurik"
  },
  {
   "id": "014-story-7-fb",
