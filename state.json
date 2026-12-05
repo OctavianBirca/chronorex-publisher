@@ -1305,5 +1305,15 @@
   "at": "2026-12-05T15:21:08.709Z",
   "id": "4149519375353028"
  },
- "_removed_013-story-6.mp4": "2026-12-05T15:21:11.584Z"
+ "_removed_013-story-6.mp4": "2026-12-05T15:21:11.584Z",
+ "014-story-7-fb": {
+  "status": "paused",
+  "at": "2026-12-05T16:22:11.593Z",
+  "note": "stopped by the user 2026-12-05"
+ },
+ "014-story-8-fb": {
+  "status": "paused",
+  "at": "2026-12-05T16:22:11.595Z",
+  "note": "stopped by the user 2026-12-05"
+ }
 }
