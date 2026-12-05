@@ -1807,5 +1807,77 @@
   "at": "2026-12-05T20:30:00.000Z",
   "asset": "015-reel-fb.mp4",
   "caption": "A foreigner invited to rule a land at war, a rebel cut down with all his men, and a dynasty that ruled for seven centuries. Rurik, the Varangian prince of the Rus'. Viking Saga ep. 15. Next: Aud the Deep-minded.\n#vikings #history #vikingsaga #rurik #medievalhistory"
+ },
+ {
+  "id": "015-story-1-fb",
+  "ep": 15,
+  "key": "story.parts.0.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T07:01:00.000Z",
+  "asset": "015-story-1.mp4"
+ },
+ {
+  "id": "015-story-2-fb",
+  "ep": 15,
+  "key": "story.parts.1.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T08:26:00.000Z",
+  "asset": "015-story-2.mp4"
+ },
+ {
+  "id": "015-story-3-fb",
+  "ep": 15,
+  "key": "story.parts.2.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T09:51:00.000Z",
+  "asset": "015-story-3.mp4"
+ },
+ {
+  "id": "015-story-4-fb",
+  "ep": 15,
+  "key": "story.parts.3.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T11:16:00.000Z",
+  "asset": "015-story-4.mp4"
+ },
+ {
+  "id": "015-story-5-fb",
+  "ep": 15,
+  "key": "story.parts.4.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T12:41:00.000Z",
+  "asset": "015-story-5.mp4"
+ },
+ {
+  "id": "015-story-6-fb",
+  "ep": 15,
+  "key": "story.parts.5.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T14:06:00.000Z",
+  "asset": "015-story-6.mp4"
+ },
+ {
+  "id": "015-story-7-fb",
+  "ep": 15,
+  "key": "story.parts.6.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T15:31:00.000Z",
+  "asset": "015-story-7.mp4"
+ },
+ {
+  "id": "015-story-8-fb",
+  "ep": 15,
+  "key": "story.parts.7.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T16:56:00.000Z",
+  "asset": "015-story-8.mp4"
+ },
+ {
+  "id": "015-story-9-fb",
+  "ep": 15,
+  "key": "story.parts.8.facebook",
+  "kind": "fb-story",
+  "at": "2026-12-06T18:21:00.000Z",
+  "asset": "015-story-9.mp4"
  }
 ]
