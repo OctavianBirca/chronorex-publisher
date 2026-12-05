@@ -1315,5 +1315,11 @@
   "status": "paused",
   "at": "2026-12-05T16:22:11.595Z",
   "note": "stopped by the user 2026-12-05"
+ },
+ "015-reel-fb": {
+  "status": "done",
+  "at": "2026-12-05T20:30:52.924Z",
+  "id": "1839863600593114",
+  "url": "https://www.facebook.com/reel/1839863600593114/"
  }
 }
