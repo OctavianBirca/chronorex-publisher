@@ -1887,20 +1887,20 @@
   "asset": "015-story-8.mp4"
  },
  {
+  "id": "016-reel-fb",
+  "ep": 16,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-12-06T17:06:00.000Z",
+  "asset": "016-reel-fb.mp4",
+  "caption": "A king's widow whose son was killed, a ship built in secret under her enemies' eyes, and a whole clan carried across the ocean. Aud the Deep-minded, the woman who settled Iceland. Viking Saga ep. 16. Next: Halfdan Ragnarsson.\n#vikings #history #vikingsaga #iceland #medievalhistory"
+ },
+ {
   "id": "015-story-9-fb",
   "ep": 15,
   "key": "story.parts.8.facebook",
   "kind": "fb-story",
   "at": "2026-12-06T18:21:00.000Z",
   "asset": "015-story-9.mp4"
- },
- {
-  "id": "016-reel-fb",
-  "ep": 16,
-  "key": "facebook",
-  "kind": "fb-reel",
-  "at": "2026-12-06T19:00:00.000Z",
-  "asset": "016-reel-fb.mp4",
-  "caption": "A king's widow whose son was killed, a ship built in secret under her enemies' eyes, and a whole clan carried across the ocean. Aud the Deep-minded, the woman who settled Iceland. Viking Saga ep. 16. Next: Halfdan Ragnarsson.\n#vikings #history #vikingsaga #iceland #medievalhistory"
  }
 ]
