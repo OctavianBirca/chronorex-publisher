@@ -399,3 +399,4 @@
 06/12/2026 10:51:08 015-story-3-fb: published 2991529134579599
 06/12/2026 12:16:09 015-story-4-fb: published 1172215795171995
 06/12/2026 12:16:12 014-story-3.mp4: removed from the cloud (all its posts are out since yesterday)
+06/12/2026 12:16:36 016-poster-fb: published https://www.facebook.com/122106052731551525/posts/122112844017551525 (25 min late)
