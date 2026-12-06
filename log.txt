@@ -403,3 +403,4 @@
 06/12/2026 13:41:10 015-story-5-fb: published 4597748010444132
 06/12/2026 13:41:15 014-story-4.mp4: removed from the cloud (all its posts are out since yesterday)
 06/12/2026 15:06:08 015-story-6-fb: published 1165231062582649
+06/12/2026 15:06:11 014-story-5.mp4: removed from the cloud (all its posts are out since yesterday)
