@@ -1833,6 +1833,20 @@
   "asset": "015-story-3.mp4"
  },
  {
+  "id": "016-poster-fb",
+  "ep": 16,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-06T10:52:00.000Z",
+  "assets": [
+   "016-poster-1.png",
+   "016-poster-2.png",
+   "016-poster-3.png",
+   "016-poster-4.png"
+  ],
+  "caption": "A king's widow whose son was killed, a ship built in secret under her enemies' eyes, and a whole clan carried across the ocean.\n\nThis is Aud the Deep-minded, one of the first settlers of Iceland.\n\nSwipe → her world on the map of the time, her family tree, and who's who.\n\nViking Saga, episode 16, today on YouTube @chronorexhistory: 20:00 CET · 19:00 GMT · 2 pm ET · 11 am PT. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #iceland"
+ },
+ {
   "id": "015-story-4-fb",
   "ep": 15,
   "key": "story.parts.3.facebook",
