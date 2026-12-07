@@ -432,3 +432,4 @@
 07/12/2026 16:41:08 016-story-8-fb: published 2825119161302251
 07/12/2026 16:41:12 015-story-7.mp4: removed from the cloud (all its posts are out since yesterday)
 07/12/2026 17:51:08 016-story-9-fb: published 1633408067934573
+07/12/2026 18:00:25 017-reel-fb: published https://www.facebook.com/reel/1770448237351807/
