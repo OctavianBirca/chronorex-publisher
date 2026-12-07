@@ -1976,6 +1976,15 @@
   "asset": "016-story-9.mp4"
  },
  {
+  "id": "017-reel-fb",
+  "ep": 17,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-12-07T17:00:00.000Z",
+  "asset": "017-reel-fb.mp4",
+  "caption": "A Viking king who broke the kingdoms of England, killed a prince of Dublin by treachery, and was cast out by his own men. Halfdan Ragnarsson. Viking Saga ep. 17. Next: Ivar the Boneless.\n#vikings #history #vikingsaga #greatheathenarmy #medievalhistory"
+ },
+ {
   "id": "016-story-10-fb",
   "ep": 16,
   "key": "story.parts.9.facebook",
