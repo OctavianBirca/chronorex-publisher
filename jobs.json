@@ -1993,6 +1993,19 @@
   "asset": "016-story-10.mp4"
  },
  {
+  "id": "017-poster-fb",
+  "ep": 17,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-07T18:53:00.000Z",
+  "assets": [
+   "017-poster-1.png",
+   "017-poster-2.png",
+   "017-poster-3.png"
+  ],
+  "caption": "A Viking king who broke the kingdoms of England, killed a prince of Dublin by treachery, and was cast out by his own men.\n\nThis is Halfdan, the man legend calls Halfdan Ragnarsson.\n\nSwipe → his world on the map of the time and who's who.\n\nViking Saga, episode 17, now on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #greatheathenarmy"
+ },
+ {
   "id": "016-story-11-fb",
   "ep": 16,
   "key": "story.parts.10.facebook",
