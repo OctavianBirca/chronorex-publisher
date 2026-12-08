@@ -2014,6 +2014,15 @@
   "asset": "016-story-11.mp4"
  },
  {
+  "id": "018-reel-fb",
+  "ep": 18,
+  "key": "facebook",
+  "kind": "fb-reel",
+  "at": "2026-12-08T17:30:00.000Z",
+  "asset": "018-reel-fb.mp4",
+  "caption": "A man with no bones, carried into battle on a shield, who is said to have carved a king alive. Ivar the Boneless, or Ímar, king of Dublin? Viking Saga ep. 18. Next: Ubba.\n#vikings #history #vikingsaga #ivartheboneless #medievalhistory"
+ },
+ {
   "id": "promo-france-fr-reel-fb",
   "key": "promo.facebook",
   "kind": "fb-reel",
