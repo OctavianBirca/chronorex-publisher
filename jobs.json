@@ -2073,5 +2073,18 @@
   "at": "2026-12-10T17:00:00.000Z",
   "asset": "020-reel-fb.mp4",
   "caption": "A Viking who made a blood sacrifice for three ravens, lost a daughter to the sea, and gave an island its cold name. Hrafna-Flóki. Viking Saga ep. 20. Next: Guthrum.\n#vikings #history #vikingsaga #floki #iceland"
+ },
+ {
+  "id": "020-poster-fb",
+  "ep": 20,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-11T08:00:00.000Z",
+  "assets": [
+   "020-poster-1.png",
+   "020-poster-2.png",
+   "020-poster-3.png"
+  ],
+  "caption": "A Viking who followed three ravens across the ocean, lost his herds to the winter, and gave an island its cold name: Iceland.\n\nThis is Hrafna-Flóki, Flóki of the Ravens.\n\nSwipe → his voyage on the map of the time and who's who.\n\nViking Saga, episode 20, now on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #floki #iceland"
  }
 ]
