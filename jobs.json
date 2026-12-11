@@ -2095,5 +2095,18 @@
   "at": "2026-12-11T17:00:00.000Z",
   "asset": "021-reel-fb.mp4",
   "caption": "He broke his oaths, drove a king into the marshes, and ended as that king's godson. Guthrum. Viking Saga ep. 21. Next: Ingólfur Arnarson.\n#vikings #history #vikingsaga #guthrum #alfredthegreat"
+ },
+ {
+  "id": "021-poster-fb",
+  "ep": 21,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-12T08:00:00.000Z",
+  "assets": [
+   "021-poster-1.png",
+   "021-poster-2.png",
+   "021-poster-3.png"
+  ],
+  "caption": "He broke his oaths, drove Alfred the Great into the marshes, and ended as Alfred's godson.\n\nThis is Guthrum, the Danish king who began the Danelaw.\n\nSwipe → his war on the map of the time and who's who.\n\nViking Saga, episode 21, now on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #guthrum #danelaw"
  }
 ]
