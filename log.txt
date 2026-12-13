@@ -480,3 +480,4 @@
 12/12/2026 18:00:42 022-reel-fb: published https://www.facebook.com/reel/1631080729046994/
 12/12/2026 18:00:45 021-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 13/12/2026 09:00:08 022-poster-fb: published https://www.facebook.com/122106052731551525/posts/122115105939551525
+13/12/2026 09:00:11 021-poster-1.png: removed from the cloud (all its posts are out since yesterday)
