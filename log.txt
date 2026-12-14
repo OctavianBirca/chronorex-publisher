@@ -491,3 +491,4 @@
 14/12/2026 09:00:15 022-poster-2.png: removed from the cloud (all its posts are out since yesterday)
 14/12/2026 09:00:17 022-poster-3.png: removed from the cloud (all its posts are out since yesterday)
 14/12/2026 09:00:19 022-poster-4.png: removed from the cloud (all its posts are out since yesterday)
+14/12/2026 12:30:40 promo-branches-france-fr-1412-fb: published https://www.facebook.com/reel/2193386244699324/
