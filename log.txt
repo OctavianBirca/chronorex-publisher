@@ -486,3 +486,4 @@
 13/12/2026 12:40:13 promo-england-en-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 13/12/2026 18:00:39 023-reel-fb: published https://www.facebook.com/reel/1084417154673721/
 13/12/2026 18:00:42 022-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
+14/12/2026 09:00:09 023-poster-fb: published https://www.facebook.com/122106052731551525/posts/122115406437551525
