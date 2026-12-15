@@ -71,6 +71,12 @@ async function viaUrl(job, fn) {
 
 const T = () => process.env.META_TOKEN;
 let ids;
+// first comment under a Facebook post/reel (e.g. "Full episode 👉 YouTube link"): never fails the job, a retry would repost
+async function fbComment(id, text) {
+  if (!text) return {};
+  try { const c = await graph("POST", `/${id}/comments`, T(), { message: text }); return { comment: c.id }; }
+  catch (err) { log(`comment on ${id}: ERROR ${err.message}`); return { commentError: err.message }; }
+}
 async function metaIds() {
   if (!ids) { const me = await graph("GET", "/me", T(), { fields: "id,instagram_business_account{id}" }); ids = { page: me.id, ig: me.instagram_business_account?.id }; }
   return ids;
@@ -111,7 +117,7 @@ const RUN = {
       if (ph === "complete") break; if (v.status?.video_status === "error") throw new Error("reel: " + JSON.stringify(v.status));
       await sleep(15000);
     }
-    return { id: st.video_id, url };
+    return { id: st.video_id, url, ...(await fbComment(st.video_id, j.comment)) };
   },
   // Facebook photo slider (poster, map, family tree, who's who) posted live: the PC's Windows task missed it on 2026-12-03/04
   async "fb-poster"(j) {
@@ -127,7 +133,7 @@ const RUN = {
     const params = { message: j.caption }; ids.forEach((id, i) => (params[`attached_media[${i}]`] = JSON.stringify({ media_fbid: id })));
     const post = await graph("POST", `/${page}/feed`, T(), params);
     const m = await graph("GET", "/" + post.id, T(), { fields: "permalink_url" }).catch(() => ({}));
-    return { id: post.id, url: m.permalink_url, photos: ids.length };
+    return { id: post.id, url: m.permalink_url, photos: ids.length, ...(await fbComment(post.id, j.comment)) };
   },
   async threads(j) {
     const t = process.env.THREADS_TOKEN;
