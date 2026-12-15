@@ -502,3 +502,4 @@
 15/12/2026 12:30:50 promo-branches-france-en-1512-fb: published https://www.facebook.com/reel/1680049863607104/
 15/12/2026 12:30:53 promo-branches-france-fr-1412-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 15/12/2026 18:00:29 025-reel-fb: published https://www.facebook.com/reel/1677807477352986/
+15/12/2026 18:40:12 024-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
