@@ -1655,8 +1655,13 @@
   "url": "https://www.facebook.com/reel/1704240404731453/"
  },
  "_removed_promo-branches-england-en-1412-fb.mp4": "2026-12-15T19:30:48.236Z",
- "_tries_025-poster-fb": 2,
+ "_tries_025-poster-fb": 3,
  "_removed_024-poster-1.png": "2026-12-16T08:00:03.748Z",
  "_removed_024-poster-2.png": "2026-12-16T08:00:06.382Z",
- "_removed_024-poster-3.png": "2026-12-16T08:00:09.462Z"
+ "_removed_024-poster-3.png": "2026-12-16T08:00:09.462Z",
+ "025-poster-fb": {
+  "status": "failed",
+  "at": "2026-12-16T08:20:16.368Z",
+  "error": "/me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 00:20:16 PST."
+ }
 }
