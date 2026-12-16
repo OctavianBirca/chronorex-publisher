@@ -514,3 +514,4 @@
 16/12/2026 12:30:00 promo-branches-england-en-1612-fb: ERROR /me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 03:30:00 PST.
 16/12/2026 12:30:03 promo-branches-france-en-1512-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 16/12/2026 12:30:14 promo-branches-england-en-1612-fb: ERROR /me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 03:30:14 PST.
+16/12/2026 12:40:18 promo-branches-england-en-1612-fb: ERROR /me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 03:40:18 PST. (gave up)
