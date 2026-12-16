@@ -1664,5 +1664,12 @@
   "status": "failed",
   "at": "2026-12-16T11:40:18.857Z",
   "error": "/me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 03:40:18 PST."
+ },
+ "025-poster-fb": {
+  "status": "done",
+  "at": "2026-12-16T16:10:27.835Z",
+  "id": "1456115877585327_122116267179551525",
+  "url": "https://www.facebook.com/122106052731551525/posts/122116267179551525",
+  "photos": 3
  }
 }
