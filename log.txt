@@ -519,3 +519,4 @@
 16/12/2026 18:00:30 026-reel-fb: published https://www.facebook.com/reel/3554361704742933/
 16/12/2026 18:00:33 025-reel-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 16/12/2026 20:30:56 promo-branches-france-fr-1612-fb: published https://www.facebook.com/reel/1721322652735614/
+16/12/2026 20:31:02 promo-branches-england-fr-1512-fb.mp4: removed from the cloud (all its posts are out since yesterday)
