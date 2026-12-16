@@ -507,3 +507,4 @@
 15/12/2026 20:30:48 promo-branches-england-en-1412-fb.mp4: removed from the cloud (all its posts are out since yesterday)
 16/12/2026 09:00:00 025-poster-fb: ERROR /me: Error validating access token: Session has expired on Tuesday, 15-Dec-26 13:00:00 PST. The current time is Wednesday, 16-Dec-26 00:00:00 PST.
 16/12/2026 09:00:03 024-poster-1.png: removed from the cloud (all its posts are out since yesterday)
+16/12/2026 09:00:06 024-poster-2.png: removed from the cloud (all its posts are out since yesterday)
