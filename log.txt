@@ -541,3 +541,4 @@
 18/12/2026 21:22:31 028-reel-fb: published https://www.facebook.com/reel/1791145681981741/ (18 min late)
 19/12/2026 09:00:08 028-poster-fb: published https://www.facebook.com/122106052731551525/posts/122117024379551525
 19/12/2026 09:00:10 027-poster-1.png: removed from the cloud (all its posts are out since yesterday)
+19/12/2026 09:00:12 027-poster-2.png: removed from the cloud (all its posts are out since yesterday)
