@@ -2369,5 +2369,19 @@
   "at": "2026-12-20T17:00:00.000Z",
   "asset": "030-reel-fb.mp4",
   "caption": "At nightfall he turned berserk. King Harald killed his brother, so he took revenge, fled to Iceland and followed his father's coffin to a new home. Skallagrím, Bald Grim, father of Egil. Viking Saga ep. 30. Next: Ragnall ua Ímair.\n#vikings #history #vikingsaga #iceland #norse"
+ },
+ {
+  "id": "030-poster-fb",
+  "ep": 30,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-21T08:00:00.000Z",
+  "assets": [
+   "030-poster-1.png",
+   "030-poster-2.png",
+   "030-poster-3.png",
+   "030-poster-4.png"
+  ],
+  "caption": "King Harald Fairhair killed his brother. He refused to serve the king, took his revenge at sea, and sailed for Iceland.\n\nHis father died on the voyage; where the coffin washed ashore, the son built his farm. This is Skallagrím, Bald Grim: berserk by night, smith by day, and father of Egil, Iceland's greatest skald.\n\nSwipe → his voyage on the map of the time, his family tree and who's who.\n\nViking Saga, episode 30, now on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #iceland #norse"
  }
 ]
