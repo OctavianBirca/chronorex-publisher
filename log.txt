@@ -550,3 +550,4 @@
 20/12/2026 09:00:17 028-poster-2.png: removed from the cloud (all its posts are out since yesterday)
 20/12/2026 09:00:19 028-poster-3.png: removed from the cloud (all its posts are out since yesterday)
 20/12/2026 09:00:21 028-poster-4.png: removed from the cloud (all its posts are out since yesterday)
+20/12/2026 18:00:43 030-reel-fb: published https://www.facebook.com/reel/1221127613574336/
