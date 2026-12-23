@@ -2436,5 +2436,19 @@
   "at": "2026-12-23T22:00:00.000Z",
   "asset": "033-reel-fb.mp4",
   "caption": "One eye, two kingdoms. He killed a high king of Ireland, then married the sister of the king of England. Sitric Cáech, king of Dublin and York. Viking Saga ep. 33. Next: Igor of Kyiv.\n#vikings #history #vikingsaga #dublin #ireland"
+ },
+ {
+  "id": "033-poster-fb",
+  "ep": 33,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2026-12-24T08:00:00.000Z",
+  "assets": [
+   "033-poster-1.png",
+   "033-poster-2.png",
+   "033-poster-3.png",
+   "033-poster-4.png"
+  ],
+  "caption": "In September 919 the high king of Ireland marched on Dublin. He died there, with the kings of Ulster, Brega and Airgialla.\n\nThe man who beat them was Sitric Cáech, the One-Eyed, a grandson of Ímar. Seven years later he was king at York, and Æthelstan, king of the English, gave him his sister as a wife.\n\nSwipe → his campaigns on the map of the time, his family tree and who's who.\n\nViking Saga, episode 33, now on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #dublin #ireland"
  }
 ]
