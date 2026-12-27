@@ -595,3 +595,4 @@
 27/12/2026 09:00:08 036-poster-fb: published https://www.facebook.com/122106052731551525/posts/122119061439551525
 27/12/2026 09:00:10 035-poster-1.png: removed from the cloud (all its posts are out since yesterday)
 27/12/2026 09:00:13 035-poster-2.png: removed from the cloud (all its posts are out since yesterday)
+27/12/2026 09:00:15 035-poster-3.png: removed from the cloud (all its posts are out since yesterday)
