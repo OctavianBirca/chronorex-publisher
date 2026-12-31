@@ -2620,5 +2620,19 @@
   "at": "2026-12-31T19:16:00.000Z",
   "asset": "041-reel-fb.mp4",
   "caption": "Your phone carries the name of a Viking king. He united the Danes, trapped his own foster son, and in the saga died by an arrow at the fire. Harald Bluetooth. Viking Saga ep. 41. Next: Haakon the Good.\n#vikings #history #vikingsaga #bluetooth #denmark"
+ },
+ {
+  "id": "041-poster-fb",
+  "ep": 41,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2027-01-01T08:00:00.000Z",
+  "assets": [
+   "041-poster-1.png",
+   "041-poster-2.png",
+   "041-poster-3.png",
+   "041-poster-4.png"
+  ],
+  "caption": "Look at the Bluetooth logo on your phone. Those are two runes, H and B: Harald Bluetooth.\n\nHe was king of the Danes from around 958. He raised the great stone at Jelling for his parents, Gorm and Thyra, and wrote on it that he had made the Danes Christian. He built fortresses in perfect circles. And he lost his kingdom to his own son, Sweyn Forkbeard.\n\nWhy the tooth? Nobody knows. The nickname first appears around 1140, some 150 years after his death.\n\nSwipe → his Denmark on the map of the time, his family tree and who's who.\n\nViking Saga, episode 41, on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #bluetooth #denmark"
  }
 ]
