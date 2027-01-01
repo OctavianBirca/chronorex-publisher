@@ -630,3 +630,4 @@
 01/01/2027 10:25:15 041-poster-fb: published https://www.facebook.com/122106052731551525/posts/122120323713551525 (85 min late)
 01/01/2027 10:25:17 040-poster-1.png: removed from the cloud (all its posts are out since yesterday)
 01/01/2027 10:25:19 040-poster-2.png: removed from the cloud (all its posts are out since yesterday)
+01/01/2027 10:25:21 040-poster-3.png: removed from the cloud (all its posts are out since yesterday)
