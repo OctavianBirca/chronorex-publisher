@@ -2643,5 +2643,19 @@
   "at": "2027-01-01T17:00:00.000Z",
   "asset": "042-reel-fb.mp4",
   "caption": "Nine ships against twenty. An old man asked his king for ten men and ten flags, and an army ran away. Haakon the Good won every battle against his nephews, and still lost the crown to them. Viking Saga ep. 42. Next: Olaf Cuarán.\n#vikings #history #vikingsaga #norway #heimskringla"
+ },
+ {
+  "id": "042-poster-fb",
+  "ep": 42,
+  "key": "poster.facebook",
+  "kind": "fb-poster",
+  "at": "2027-01-02T08:00:00.000Z",
+  "assets": [
+   "042-poster-1.png",
+   "042-poster-2.png",
+   "042-poster-3.png",
+   "042-poster-4.png"
+  ],
+  "caption": "How do you beat an army with ten flags?\n\nAround 955 the sons of Erik Bloodaxe landed in Norway with twenty ships. King Haakon had nine. Old Egil Ullserk took ten men with ten banners and spread them out behind a ridge, so that only the flags showed. The enemy thought a second army was coming, and ran. Egil died that day, sword in hand, as he had wished.\n\nThat is how the saga tells it. What his own poet left us is the ending: a Christian king, laid in a pagan mound, welcomed in Valhalla.\n\nSwipe → his Norway on the map of the time, his family tree and who's who.\n\nViking Saga, episode 42, on YouTube @chronorexhistory. Portraits are AI-generated illustrations.\n\n#vikings #history #vikingsaga #norway #heimskringla"
  }
 ]
